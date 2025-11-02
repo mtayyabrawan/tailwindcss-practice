@@ -12,6 +12,7 @@ function FintaLandingPage() {
             <div className="relative container mx-auto h-full w-full">
                 <Navbar />
                 <HeroSection />
+                <ExampleImage />
             </div>
         </div>
     );
@@ -60,7 +61,7 @@ function CtaBtn() {
 
 function HeroSection() {
     return (
-        <div className="flex h-[calc(100svh-10rem)] w-full flex-col items-center justify-center gap-5">
+        <div className="flex h-135 w-full flex-col items-center justify-center gap-5">
             <Anouncement />
             <Heading />
             <Description />
@@ -100,7 +101,7 @@ function CtaSection() {
     return (
         <div className="flex items-center justify-center gap-2">
             <CtaBtn />
-            <button className="flex items-center justify-center gap-2 px-3 py-1.5 outline-hidden">
+            <button className="flex items-center justify-center gap-2 px-3 font-medium outline-hidden">
                 <span>Pricing</span>
                 <span className="text-xl text-neutral-500">&rarr;</span>
             </button>
@@ -110,4 +111,16 @@ function CtaSection() {
 
 function Info() {
     return <p className="text-sm text-neutral-500">For US-based startups.</p>;
+}
+
+function ExampleImage() {
+    return (
+        <div className="h-auto w-full pb-10">
+            <img
+                src="../../assets/finta-example.webp"
+                alt="Example"
+                className="mx-auto block w-[90%] rounded-lg shadow-md shadow-neutral-400"
+            />
+        </div>
+    );
 }
