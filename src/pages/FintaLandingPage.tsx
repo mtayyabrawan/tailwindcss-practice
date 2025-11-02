@@ -31,7 +31,7 @@ function Navbar() {
         <header className="flex h-auto w-[95%] items-center justify-between p-4">
             <Link to="./">
                 <img
-                    src="../../assets/finta-logo.svg"
+                    src="../assets/finta-logo.svg"
                     alt="Finta"
                     className="h-6"
                 />
@@ -117,7 +117,7 @@ function ExampleImage() {
     return (
         <div className="h-auto w-full pb-10">
             <img
-                src="../../assets/finta-example.webp"
+                src="../assets/finta-example.webp"
                 alt="Example"
                 className="mx-auto block w-[90%] rounded-lg shadow-md shadow-neutral-400"
             />
